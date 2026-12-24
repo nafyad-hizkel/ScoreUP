@@ -1,0 +1,15 @@
+[
+  { "id": "afaan_oromoo", "name": "Afaan Oromoo", "icon": "translate", "order": 1, "grade": 10 },
+  { "id": "english", "name": "English", "icon": "menu_book", "order": 2, "grade": 10 },
+  { "id": "amharic", "name": "Amharic", "icon": "forum", "order": 3, "grade": 10 },
+  { "id": "mathematics", "name": "Mathematics", "icon": "functions", "order": 4, "grade": 10 },
+  { "id": "physics", "name": "Physics", "icon": "bolt", "order": 5, "grade": 10 },
+  { "id": "chemistry", "name": "Chemistry", "icon": "science", "order": 6, "grade": 10 },
+  { "id": "biology", "name": "Biology", "icon": "biotech", "order": 7, "grade": 10 },
+  { "id": "geography", "name": "Geography", "icon": "public", "order": 8, "grade": 10 },
+  { "id": "history", "name": "History", "icon": "history_edu", "order": 9, "grade": 10 },
+  { "id": "information_technology", "name": "Information Technology", "icon": "computer", "order": 10, "grade": 10 },
+  { "id": "economics", "name": "Economics", "icon": "trending_up", "order": 11, "grade": 10 },
+  { "id": "citizenship", "name": "Citizenship", "icon": "gavel", "order": 12, "grade": 10 },
+  { "id": "hpe", "name": "HPE", "icon": "directions_run", "order": 13, "grade": 10 }
+]

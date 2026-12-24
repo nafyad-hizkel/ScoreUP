@@ -1,0 +1,144 @@
+{
+  "subject": "Mathematics",
+  "chapter": "Sample Chapter: Linear Equations",
+  "items": [
+    {
+      "type": "objective",
+      "topic": "Solving one-variable linear equations",
+      "pageStart": 1,
+      "pageEnd": 6,
+      "title": "Isolate the variable",
+      "body": "Use inverse operations on both sides of an equation to solve for an unknown variable."
+    },
+    {
+      "type": "objective",
+      "topic": "Checking solutions",
+      "pageStart": 4,
+      "pageEnd": 8,
+      "title": "Verify answers by substitution",
+      "body": "Substitute your solution back into the original equation to verify both sides are equal."
+    },
+    {
+      "type": "note",
+      "topic": "Solving one-variable linear equations",
+      "pageStart": 1,
+      "pageEnd": 3,
+      "title": "Sample Note: Balance Method",
+      "body": "A linear equation has the form ax + b = c where a is not zero.\n\n1. Undo addition or subtraction first.\n2. Undo multiplication or division next.\n3. Always do the same operation to both sides so the equation stays balanced."
+    },
+    {
+      "type": "note",
+      "topic": "Checking solutions",
+      "pageStart": 4,
+      "pageEnd": 6,
+      "title": "Sample Note: Check Every Solution",
+      "body": "Replace the variable with your answer in the original equation. If the left-hand side equals the right-hand side, your solution is correct."
+    },
+    {
+      "type": "explanation",
+      "topic": "Solving one-variable linear equations",
+      "pageStart": 1,
+      "pageEnd": 5,
+      "level": "light",
+      "title": "Linear Equations (Light)",
+      "body": "Think of an equation like a balanced scale. Whatever you add, subtract, multiply, or divide on one side, do the exact same thing on the other side.\n\nQuick example:\n2x + 3 = 11\nSubtract 3 from both sides -> 2x = 8\nDivide both sides by 2 -> x = 4."
+    },
+    {
+      "type": "explanation",
+      "topic": "Solving one-variable linear equations",
+      "pageStart": 1,
+      "pageEnd": 5,
+      "level": "medium",
+      "title": "Linear Equations (Medium)",
+      "body": "A one-variable linear equation puts the variable to the first power only (for example, ax + b = c with a != 0).\n\nSteps to solve:\n1. Simplify each side (combine like terms, clear parentheses).\n2. Move variable terms to one side and constant numbers to the other side.\n3. Divide by the coefficient of the variable.\n4. Check your answer by substituting back.\n\nExample:\n3(x - 2) = 12\n3x - 6 = 12\n3x = 18\nx = 6.\nCheck: 3(6 - 2) = 3(4) = 12."
+    },
+    {
+      "type": "explanation",
+      "topic": "Solving one-variable linear equations",
+      "pageStart": 1,
+      "pageEnd": 6,
+      "level": "detailed",
+      "title": "Linear Equations (Detailed)",
+      "body": "Linear equations in one variable represent a straight-line balance relationship where the highest exponent on x is 1.\n\nGeneral Form: ax + b = c (a != 0)\nExact solution: x = (c - b) / a\n\nWhen variables appear on both sides (ax + b = cx + d):\n- Subtract cx from both sides: (a - c)x + b = d\n- Subtract b from both sides: (a - c)x = d - b\n- If a != c, there is exactly one solution: x = (d - b) / (a - c).\n- If a = c and b = d, every real number is a solution (identity).\n- If a = c and b != d, there is no solution (contradiction).\n\nWorked Example:\n5x - 4 = 2x + 11\nSubtract 2x: 3x - 4 = 11\nAdd 4: 3x = 15\nDivide by 3: x = 5.\nCheck LHS: 5(5) - 4 = 21. Check RHS: 2(5) + 11 = 21."
+    },
+    {
+      "type": "question",
+      "topic": "Solving one-variable linear equations",
+      "pageStart": 1,
+      "pageEnd": 3,
+      "difficulty": "easy",
+      "title": "Solve for x: 2x + 4 = 10",
+      "body": "Subtract 4 from both sides to get 2x = 6, then divide by 2 to find x = 3.",
+      "options": ["x = 2", "x = 3", "x = 4", "x = 7"],
+      "answerIndex": 1
+    },
+    {
+      "type": "question",
+      "topic": "Solving one-variable linear equations",
+      "pageStart": 2,
+      "pageEnd": 4,
+      "difficulty": "easy",
+      "title": "Solve for y: y - 7 = 12",
+      "body": "Add 7 to both sides: y = 12 + 7 = 19.",
+      "options": ["y = 5", "y = 17", "y = 19", "y = 21"],
+      "answerIndex": 2
+    },
+    {
+      "type": "question",
+      "topic": "Solving one-variable linear equations",
+      "pageStart": 3,
+      "pageEnd": 5,
+      "difficulty": "medium",
+      "title": "Solve for x: 3(x - 2) = 15",
+      "body": "Divide both sides by 3 to get x - 2 = 5, then add 2 to get x = 7.",
+      "options": ["x = 3", "x = 5", "x = 7", "x = 9"],
+      "answerIndex": 2
+    },
+    {
+      "type": "question",
+      "topic": "Checking solutions",
+      "pageStart": 4,
+      "pageEnd": 6,
+      "difficulty": "medium",
+      "title": "Which value solves 5x - 4 = 2x + 11?",
+      "body": "Subtract 2x to get 3x - 4 = 11, add 4 to get 3x = 15, so x = 5.",
+      "options": ["x = 3", "x = 4", "x = 5", "x = 6"],
+      "answerIndex": 2
+    },
+    {
+      "type": "question",
+      "topic": "Checking solutions",
+      "pageStart": 5,
+      "pageEnd": 6,
+      "difficulty": "hard",
+      "title": "What happens when solving 4x + 2 = 4x + 9?",
+      "body": "Subtracting 4x from both sides leaves 2 = 9, which is false. The equation has no solution.",
+      "options": ["x = 0", "x = 7", "All real numbers", "No solution"],
+      "answerIndex": 3
+    },
+    {
+      "type": "flashcard",
+      "topic": "Solving one-variable linear equations",
+      "pageStart": 1,
+      "pageEnd": 3,
+      "title": "What is the general form of a linear equation in one variable?",
+      "body": "ax + b = c, where a is not equal to 0."
+    },
+    {
+      "type": "flashcard",
+      "topic": "Checking solutions",
+      "pageStart": 4,
+      "pageEnd": 6,
+      "title": "How do you check if your solution to an equation is correct?",
+      "body": "Substitute your value back into the original equation and check that both sides are equal."
+    },
+    {
+      "type": "tip",
+      "topic": "Solving one-variable linear equations",
+      "pageStart": 1,
+      "pageEnd": 6,
+      "title": "Write one step per line",
+      "body": "Keep equal signs lined up vertically. It cuts down sign mistakes and makes checking your work twice as fast."
+    }
+  ]
+}

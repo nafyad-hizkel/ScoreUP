@@ -1,0 +1,831 @@
+<resources>
+    <string name="app_name">ScoreUP</string>
+    <string name="app_tagline">Calm, focused study for Grade 10 students in Ethiopia</string>
+    <string name="grade_badge">Grade 10 • Ethiopia</string>
+    <string name="grade_label">Grade %1$d</string>
+    <string name="role_student">Student</string>
+    <string name="role_editor">Editor</string>
+    <string name="role_teacher">Teacher</string>
+    <string name="creators_names">Nafyad and Negasa</string>
+    <string name="contact_email">nafyad.his@outlook.com</string>
+    <string name="consent_version">3.0</string>
+    <string name="app_version_format">Version %1$s (build %2$d)</string>
+
+    <!-- Splash -->
+    <string name="splash_logo_desc">ScoreUP emblem</string>
+    <string name="splash_loading">Preparing your study space…</string>
+
+    <!-- Common States & Actions -->
+    <string name="action_retry">Try again</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_continue">Continue</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_close">Close</string>
+    <string name="action_sign_out">Sign out</string>
+    <string name="action_delete_account">Delete my account</string>
+    <string name="state_offline_banner">You are offline. Saved data stays available and changes will sync when you reconnect.</string>
+    <string name="state_offline_short">Offline</string>
+    <string name="state_loading">Loading…</string>
+    <string name="state_error_generic">Something went wrong. Please try again.</string>
+
+    <!-- Sign In Screen -->
+    <string name="signin_illustration_desc">Calm student desk with stacked notebooks and a warm lamp</string>
+    <string name="signin_title">Welcome to ScoreUP</string>
+    <string name="signin_subtitle">Build stronger study habits and improve your Grade 10 scores across all 13 subjects — online or offline.</string>
+    <string name="signin_button_google">Sign in with Google</string>
+    <string name="signin_loading">Signing in…</string>
+    <string name="signin_privacy_note_title">Safe and simple sign-in</string>
+    <string name="signin_privacy_note_body">We only take your name, email, and profile photo from Google. We never ask for or see your Google password.</string>
+    <string name="signin_no_ai_note">Human-prepared study content only. ScoreUP contains no AI inside the app and is built safely for students.</string>
+    <string name="signin_error_no_activity">Unable to open Google Sign-In on this screen.</string>
+    <string name="signin_error_config">Google Sign-In is not configured yet. Please check your Firebase setup.</string>
+    <string name="signin_error_unexpected">Google returned an unexpected credential. Please try again.</string>
+    <string name="signin_error_failed">Sign-in could not be completed. Please check your connection and try again.</string>
+    <string name="signin_error_offline">Connect to the internet once to sign in with Google.</string>
+    <string name="signin_error_cancelled">Sign-in was cancelled. Tap the button whenever you are ready.</string>
+
+    <!-- Consent Screen (Privacy Policy & Terms) -->
+    <string name="consent_title">Your privacy comes first</string>
+    <string name="consent_greeting">Hi %1$s, please review and accept both sections to continue.</string>
+    <string name="consent_tab_privacy">Privacy Policy</string>
+    <string name="consent_tab_terms">Terms &amp; Conditions</string>
+    <string name="consent_version_badge">Policy version %1$s</string>
+    <string name="consent_check_privacy">I have read and agree to the Privacy Policy</string>
+    <string name="consent_check_terms">I have read and agree to the Terms and Conditions</string>
+    <string name="consent_accept_button">Accept and Continue</string>
+    <string name="consent_saving">Saving your agreement…</string>
+    <string name="consent_save_error">We could not save your consent yet. Please check your connection and try again.</string>
+    <string name="consent_offline_saved">Saved on this device. It will sync automatically when you reconnect.</string>
+
+    <!-- Privacy Policy Content (Plain Language) -->
+    <string name="consent_update_banner">We updated our Privacy Policy to explain optional Teacher &amp; Classes links (in addition to anonymous Ranking and optional Friends). Please review and accept version %1$s to continue.</string>
+    <string name="privacy_intro_title">Simple summary</string>
+    <string name="privacy_intro_body">ScoreUP is built by Nafyad and Negasa for Grade 10 students in Ethiopia. This policy explains in plain words how we protect your information, including anonymous rankings, optional friends, and optional classroom links with your teacher.</string>
+    <string name="privacy_collect_title">What we collect</string>
+    <string name="privacy_collect_body">• Your name, email address, and profile photo URL from your Google account.\n• Your role (student), your grade (Grade 10), and when your account was created.\n• The policy version you accepted and the date and time you accepted it.\n• Your own study progress, quiz attempts, reading sessions, streaks, and achievements.\n• Optional anonymous ranking record (scores per subject only — random ID, with no name, email, or user ID).\n• Optional friends profile (only if you turn Friends ON: your display name, scores, and rank only).\n• Optional class link (only if you enter a teacher\'s 8-character class code and tap Confirm Join).</string>
+    <string name="privacy_why_title">Why we collect it</string>
+    <string name="privacy_why_body">We use this information only to sign you in safely, remember that you accepted these rules, track your personal progress, compute your anonymous rank from qualifying quizzes, let accepted friends encourage each other if you turn Friends on, and let your teacher support your study if you join their class.</string>
+    <string name="privacy_who_title">Who can see your data</string>
+    <string name="privacy_who_body">• Only you can read and edit your personal profile, email, private comments, consent, and friend code.\n• If you join a teacher\'s class using their code and confirm, that teacher can see ONLY your name, grade, subject ratings/goals, quiz attempts, study minutes, and completed objectives.\n• Teachers can NEVER see your email, password, private comments, or friend list. Leaving a class stops their access immediately.\n• Anonymous rankings store a random ID with scores only — never your name, email, or user ID.\n• Friends is OFF until you turn it on. Only accepted friends can see your display name, scores, and rank. Removing or blocking a friend stops access immediately.\n• Shared textbooks and subjects are managed only by authorized adult editors.\n• We never sell your data, never show ads, and never send your data to AI services.</string>
+    <string name="privacy_no_ai_title">No AI inside ScoreUP</string>
+    <string name="privacy_no_ai_body">Because students using ScoreUP are under 18, we do not include any AI chatbots or AI models inside the app. All study content is prepared and checked in advance by people.</string>
+    <string name="privacy_delete_title">How to delete your account and data</string>
+    <string name="privacy_delete_body">You can delete everything anytime inside the app: open Settings or your profile menu, choose \"Delete my account\", and confirm. This permanently removes your ScoreUP profile, saved study subcollections, anonymous ranking record, friend code, friend links, shared friend card, class memberships, teacher summary, and sign-in account. You can also email us at nafyad.his@outlook.com for help.</string>
+    <string name="privacy_contact_title">Questions or concerns</string>
+    <string name="privacy_contact_body">Students, parents, and teachers can contact Nafyad and Negasa at nafyad.his@outlook.com anytime.</string>
+
+    <!-- Terms & Conditions Content (Plain Language) -->
+    <string name="terms_intro_title">Using ScoreUP fairly</string>
+    <string name="terms_intro_body">ScoreUP is a calm study tool created to help Grade 10 students in Ethiopia understand their subjects and grow their scores step by step.</string>
+    <string name="terms_account_title">Your account</string>
+    <string name="terms_account_body">Sign in with your own Google account (or one approved by your parent or guardian). Keep your device safe. ScoreUP never asks for your Google password.</string>
+    <string name="terms_under18_title">For students under 18</string>
+    <string name="terms_under18_body">If you are under 18, please let a parent or guardian know that you are using ScoreUP. You or your parent may ask to delete your account and data at any time.</string>
+    <string name="terms_content_title">Study materials</string>
+    <string name="terms_content_body">Textbook chapters, topics, and practice materials are prepared carefully and will be added by editors in future updates. ScoreUP supports your classroom learning and does not replace your school teachers.</string>
+    <string name="terms_respect_title">Kind and honest use</string>
+    <string name="terms_respect_body">Please use ScoreUP for honest learning. Do not try to access another student\'s account or tamper with shared study content.</string>
+    <string name="terms_updates_title">Changes to these terms</string>
+    <string name="terms_updates_body">If we update the Privacy Policy or Terms in a future version, we will show the new version inside the app and ask you to review it again. Contact: nafyad.his@outlook.com.</string>
+
+    <!-- Navigation Tabs -->
+    <string name="nav_subjects">Subjects</string>
+    <string name="nav_status">Status</string>
+    <string name="nav_ranking">Ranking</string>
+    <string name="nav_about">About</string>
+
+    <!-- Profile Menu & Delete Dialog -->
+    <string name="profile_button_desc">Open profile menu</string>
+    <string name="profile_avatar_desc">Student profile photo</string>
+    <string name="profile_consent_saved">Privacy Policy v%1$s accepted</string>
+    <string name="delete_dialog_title">Delete your account?</string>
+    <string name="delete_dialog_body">This will permanently delete your ScoreUP account, your profile, consent record, anonymous ranking record, friend code and links, class memberships, teacher summary, and all saved subject and study data. You cannot undo this action.</string>
+    <string name="delete_dialog_confirm">Delete permanently</string>
+    <string name="delete_in_progress">Deleting account…</string>
+    <string name="delete_error_offline">Please connect to the internet to delete your account permanently.</string>
+    <string name="delete_error_recent_login">For your security, please sign out and sign back in with Google, then try deleting your account again.</string>
+    <string name="delete_error_failed">We could not delete your account right now. Please try again.</string>
+    <string name="profile_error_loading">Could not load your profile. Tap try again.</string>
+
+    <!-- Subjects Tab -->
+    <string name="subjects_header_title">Grade 10 Subjects</string>
+    <string name="subjects_header_subtitle">%1$d of 13 subjects ready in the cloud</string>
+    <string name="subjects_empty_illustration_desc">Open textbook with a warm amber bookmark</string>
+    <string name="subjects_empty_title">Subjects are waiting to be published</string>
+    <string name="subjects_empty_body">All 13 Ethiopian Grade 10 subjects will appear here as soon as an editor publishes them in Firebase. Chapters and textbook pages will arrive in Step 7.</string>
+    <string name="subjects_empty_offline_body">You are offline and no subjects have been cached on this device yet. Connect once to sync the 13 Grade 10 subjects.</string>
+    <string name="subjects_error_title">Could not load subjects</string>
+    <string name="subjects_chapters_coming">Chapters coming in Step 7</string>
+    <string name="subjects_order_badge">%1$02d</string>
+
+    <!-- Status Tab (Placeholder) -->
+    <string name="status_title">Study Status</string>
+    <string name="status_subtitle">Your personal progress space</string>
+    <string name="status_card_account_title">Signed in as %1$s</string>
+    <string name="status_card_account_meta">%1$s • %2$s</string>
+    <string name="status_empty_title">Progress tracking is coming next</string>
+    <string name="status_empty_body">Your study streak, completed chapters, and quiz score trends will appear here in upcoming steps. Right now, your account and privacy consent are securely saved.</string>
+    <string name="status_empty_offline">You are offline. Any progress already stored on this device remains safe.</string>
+    <string name="status_consent_badge">Policy v%1$s • %2$s</string>
+
+    <!-- Ranking Tab (Placeholder) -->
+    <string name="ranking_title">Ranking</string>
+    <string name="ranking_subtitle">Friendly motivation for Grade 10</string>
+    <string name="ranking_empty_title">Rankings are not active yet</string>
+    <string name="ranking_empty_body">In a future step, ScoreUP will introduce a safe, privacy-friendly way to celebrate steady progress. Your personal email and private data are never shown to other students.</string>
+    <string name="ranking_empty_offline">You are offline. Rankings will sync automatically once launched and connected.</string>
+
+    <!-- About Tab -->
+    <string name="about_title">About ScoreUP</string>
+    <string name="about_mission_title">Made for Grade 10 in Ethiopia</string>
+    <string name="about_mission_body">ScoreUP helps Grade 10 students strengthen their understanding and steadily improve their scores with calm, structured, offline-ready study tools.</string>
+    <string name="about_creators_label">Created by</string>
+    <string name="about_contact_label">Contact email</string>
+    <string name="about_contact_action">Send email</string>
+    <string name="about_contact_copy">Copy email</string>
+    <string name="about_contact_copied">Email address copied</string>
+    <string name="about_no_ai_title">Safe for students</string>
+    <string name="about_no_ai_body">Zero AI inside the app. No ads. No trackers. All future textbook chapters and exercises are prepared and reviewed by adults.</string>
+    <string name="about_legal_title">Privacy &amp; Terms</string>
+    <string name="about_view_privacy">Read Privacy Policy</string>
+    <string name="about_view_terms">Read Terms &amp; Conditions</string>
+    <string name="about_consent_record">Accepted version %1$s on %2$s</string>
+    <string name="about_consent_pending">Pending sync</string>
+    <string name="about_email_no_app">No email app found. You can copy nafyad.his@outlook.com instead.</string>
+    <string name="about_email_subject">ScoreUP Feedback</string>
+
+    <!-- All 13 Subject Names (for localization readiness) -->
+    <string name="subject_afaan_oromoo">Afaan Oromoo</string>
+    <string name="subject_english">English</string>
+    <string name="subject_amharic">Amharic</string>
+    <string name="subject_mathematics">Mathematics</string>
+    <string name="subject_physics">Physics</string>
+    <string name="subject_chemistry">Chemistry</string>
+    <string name="subject_biology">Biology</string>
+    <string name="subject_geography">Geography</string>
+    <string name="subject_history">History</string>
+    <string name="subject_information_technology">Information Technology</string>
+    <string name="subject_economics">Economics</string>
+    <string name="subject_citizenship">Citizenship</string>
+    <string name="subject_hpe">HPE</string>
+
+    <!-- Onboarding Common -->
+    <string name="onboarding_step_label">Step %1$d of %2$d</string>
+    <string name="onboarding_edit_title">Edit Onboarding Answers</string>
+    <string name="onboarding_back">Back</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_done">Done</string>
+    <string name="onboarding_saving">Saving…</string>
+    <string name="onboarding_save_error">Could not save this step. Please try again.</string>
+
+    <!-- Onboarding Step 1: Current Status -->
+    <string name="onboarding_s1_title">Tell us how things are going</string>
+    <string name="onboarding_s1_subtitle">Pick your grade and share a short note about your studying right now.</string>
+    <string name="onboarding_s1_grade_label">Your grade</string>
+    <string name="onboarding_s1_note_label">How is studying going now?</string>
+    <string name="onboarding_s1_note_hint">For example: I understand most lessons in class, but I need more practice before exams.</string>
+    <string name="onboarding_s1_note_error">Please write a short sentence (at least 3 characters).</string>
+    <string name="onboarding_s1_char_count">%1$d / 400</string>
+
+    <!-- Onboarding Step 2: Active Subjects -->
+    <string name="onboarding_s2_title">Which subjects are you studying now?</string>
+    <string name="onboarding_s2_subtitle">Choose at least one subject. You can change this later in Settings.</string>
+    <string name="onboarding_s2_selected_count">%1$d selected</string>
+    <string name="onboarding_s2_select_all">Select all</string>
+    <string name="onboarding_s2_clear">Clear</string>
+    <string name="onboarding_s2_error_min">Please choose at least one subject to continue.</string>
+
+    <!-- Onboarding Step 3: Per-Subject Assessment -->
+    <string name="onboarding_s3_title">How do you feel about each subject?</string>
+    <string name="onboarding_s3_counter">Subject %1$d of %2$d</string>
+    <string name="onboarding_s3_badge_active">Studying now</string>
+    <string name="onboarding_s3_badge_other">Not selected</string>
+    <string name="onboarding_s3_rating_label">How good are you at it?</string>
+    <string name="onboarding_s3_rating_1">Struggling</string>
+    <string name="onboarding_s3_rating_2">Weak</string>
+    <string name="onboarding_s3_rating_3">Okay</string>
+    <string name="onboarding_s3_rating_4">Good</string>
+    <string name="onboarding_s3_rating_5">Very good</string>
+    <string name="onboarding_s3_last_year_label">Last year\'s score (out of 100)</string>
+    <string name="onboarding_s3_not_taken">Not taken</string>
+    <string name="onboarding_s3_goal_label">Goal score (out of 100)</string>
+    <string name="onboarding_s3_hours_label">Study hours per week</string>
+    <string name="onboarding_s3_error_score">Enter a whole number from 0 to 100.</string>
+    <string name="onboarding_s3_error_hours">Enter hours from 0 to 60.</string>
+
+    <!-- Onboarding Step 4: Additional Note -->
+    <string name="onboarding_s4_title">Anything you would like to add?</string>
+    <string name="onboarding_s4_subtitle">Optional. Share a goal, a challenge, or anything that helps describe your study journey.</string>
+    <string name="onboarding_s4_note_label">Your note (optional)</string>
+    <string name="onboarding_s4_note_hint">You can leave this blank and tap Next.</string>
+    <string name="onboarding_s4_char_count">%1$d / 600</string>
+
+    <!-- Onboarding Step 5: Closing Message -->
+    <string name="onboarding_s5_title">You\'re off to a great start, %1$s!</string>
+    <string name="onboarding_s5_message">It looks like %1$s and %2$s are two of your strongest subjects right now. Giving a little steady attention to %3$s and %4$s will help balance your progress and raise your confidence. You do not need to do everything at once — small daily steps make a big difference.</string>
+    <string name="onboarding_s5_strongest_title">Your 2 strongest subjects</string>
+    <string name="onboarding_s5_weakest_title">Your 2 focus subjects</string>
+
+    <!-- Onboarding Step 6: Optional App Lock -->
+    <string name="onboarding_s6_title">Do you want to set a password?</string>
+    <string name="onboarding_s6_subtitle">This is a local password just for ScoreUP on this phone — not your Google password. It protects your study space with at least 6 characters.</string>
+    <string name="onboarding_s6_set_password">Set password</string>
+    <string name="onboarding_s6_privacy_note">Stored only on this device as a salted hash protected by the Android Keystore. Never sent to Firestore.</string>
+    <string name="onboarding_s6_fingerprint_title">Enable fingerprint unlock?</string>
+    <string name="onboarding_s6_fingerprint_body">Unlock ScoreUP faster using your fingerprint. Your local password will always work as a backup.</string>
+    <string name="onboarding_s6_enable_fingerprint">Enable fingerprint</string>
+    <string name="onboarding_s6_not_now">Not now</string>
+    <string name="onboarding_s6_enter_app">Enter ScoreUP</string>
+    <string name="onboarding_s6_lock_ready">App lock is turned on for this phone.</string>
+    <string name="onboarding_s6_lock_ready_bio">App lock and fingerprint unlock are turned on.</string>
+
+    <!-- App Lock & Password Fields -->
+    <string name="lock_title">ScoreUP is locked</string>
+    <string name="lock_subtitle">Enter your local ScoreUP password to continue.</string>
+    <string name="lock_password_label">App password</string>
+    <string name="lock_current_password_label">Current password</string>
+    <string name="lock_new_password_label">New password</string>
+    <string name="lock_confirm_password_label">Confirm password</string>
+    <string name="lock_show_password">Show password</string>
+    <string name="lock_hide_password">Hide password</string>
+    <string name="lock_unlock_button">Unlock</string>
+    <string name="lock_fingerprint_button">Use fingerprint</string>
+    <string name="lock_use_password">Use password</string>
+    <string name="lock_forgot_button">Forgot password?</string>
+    <string name="lock_forgot_title">Reset app lock?</string>
+    <string name="lock_forgot_body">Forgot password will clear your local app lock, sign you out of ScoreUP, and ask you to sign in with Google again. Your cloud data stays safe.</string>
+    <string name="lock_forgot_confirm">Clear lock &amp; sign out</string>
+    <string name="lock_error_min_length">Password must be at least 6 characters.</string>
+    <string name="lock_error_mismatch">Passwords do not match.</string>
+    <string name="lock_error_wrong">Wrong password. %1$d tries left before a wait.</string>
+    <string name="lock_error_wrong_current">Current password is incorrect.</string>
+    <string name="lock_error_wait">Too many wrong tries. Please wait %1$s before trying again.</string>
+    <string name="lock_error_save">Could not save the password securely on this device.</string>
+    <string name="lock_bio_prompt_title">Unlock ScoreUP</string>
+    <string name="lock_bio_prompt_subtitle">Confirm your fingerprint to continue</string>
+    <string name="lock_bio_enable_subtitle">Verify your fingerprint to turn on quick unlock</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_menu_item">Settings</string>
+    <string name="settings_section_lock">App lock</string>
+    <string name="settings_lock_toggle_title">Local app lock</string>
+    <string name="settings_lock_toggle_desc_on">Locks on launch and after 2 minutes in the background</string>
+    <string name="settings_lock_toggle_desc_off">Optional password kept only on this phone</string>
+    <string name="settings_bio_toggle_title">Fingerprint unlock</string>
+    <string name="settings_bio_toggle_desc">Password always works as a backup</string>
+    <string name="settings_bio_none_enrolled">Add a fingerprint in phone settings to enable this</string>
+    <string name="settings_bio_unavailable">Fingerprint unlock is not available on this phone</string>
+    <string name="settings_change_password">Change password</string>
+    <string name="settings_set_password_title">Set local app password</string>
+    <string name="settings_turn_off_title">Turn off app lock</string>
+    <string name="settings_turn_off_body">Enter your current app password to turn off the lock.</string>
+    <string name="settings_save_password">Save password</string>
+    <string name="settings_turn_off_confirm">Turn off</string>
+    <string name="settings_password_saved">App password saved.</string>
+    <string name="settings_password_changed">App password updated.</string>
+    <string name="settings_lock_disabled">App lock turned off.</string>
+    <string name="settings_section_study">Study profile</string>
+    <string name="settings_edit_onboarding">Edit onboarding answers</string>
+    <string name="settings_edit_onboarding_desc">Update your grade, active subjects, scores, and goals</string>
+    <string name="settings_security_note">Your app password is never your Google password, is stored only as a salted Keystore-protected hash on this device, and is never sent to Firestore.</string>
+    <string name="status_subjects_assessed">%1$d of 13 subjects assessed</string>
+    <string name="status_edit_answers">Edit answers</string>
+
+    <!-- Subjects Tab (Main Page) -->
+    <string name="subjects_search_hint">Search all 13 subjects…</string>
+    <string name="subjects_search_empty">No subjects match your search.</string>
+    <string name="subjects_continue_title">Continue where you left off</string>
+    <string name="subjects_continue_action">Continue</string>
+    <string name="subjects_section_studying">Studying now</string>
+    <string name="subjects_section_other">Other subjects</string>
+    <string name="subjects_section_empty_studying">No subjects here yet. Tap \"Move here\" on any subject below.</string>
+    <string name="subjects_move_to_studying">Move to Studying now</string>
+    <string name="subjects_move_to_other">Move to Other</string>
+    <string name="subjects_quiz_avg">Quiz avg: %1$d%%</string>
+    <string name="subjects_quiz_none">Quiz avg: —</string>
+    <string name="subjects_goal_short">Goal: %1$d%%</string>
+    <string name="subjects_goal_none">Goal: —</string>
+    <string name="subjects_editor_banner_title">Editor Content Manager</string>
+    <string name="subjects_editor_banner_desc">Import JSON chapters and review items before students see them</string>
+
+    <!-- Study Activity Labels -->
+    <string name="study_what_to_do">What do you want to do?</string>
+    <string name="study_sample_badge">Sample</string>
+    <string name="study_coming_soon_title">Content coming soon</string>
+    <string name="study_coming_soon_body">Teachers have not published reviewed study items for this subject yet. Check back soon.</string>
+    <string name="study_sample_notice">Showing a labelled Sample chapter so you can try every tool while real textbook chapters are prepared.</string>
+    <string name="study_revise_button">Revise (%1$d due)</string>
+    <string name="study_revise_button_empty">Revise</string>
+
+    <string name="study_act_quiz">Quizzes</string>
+    <string name="study_act_quiz_desc">Practice by difficulty &amp; chapter</string>
+    <string name="study_act_notes">Short notes</string>
+    <string name="study_act_notes_desc">Read, bookmark &amp; mark done</string>
+    <string name="study_act_explanations">Explanations</string>
+    <string name="study_act_explanations_desc">Light, medium or detailed + audio</string>
+    <string name="study_act_flashcards">Flashcards</string>
+    <string name="study_act_flashcards_desc">Flip &amp; review key ideas offline</string>
+    <string name="study_act_objectives">Objectives</string>
+    <string name="study_act_objectives_desc">Track chapter learning goals</string>
+    <string name="study_act_reading">Reading time</string>
+    <string name="study_act_reading_desc">Timer &amp; weekly target check</string>
+    <string name="study_act_tips">Study tips</string>
+    <string name="study_act_tips_desc">Short practical study advice</string>
+
+    <!-- Portion Filter -->
+    <string name="study_portion_title">Choose textbook portion</string>
+    <string name="study_portion_chapters">Chapters</string>
+    <string name="study_portion_pages">Page range</string>
+    <string name="study_chapters_hint">Leave unselected to include all chapters.</string>
+    <string name="study_no_chapters_yet">No chapters available yet.</string>
+    <string name="study_from_page">From page</string>
+    <string name="study_to_page">To page</string>
+
+    <!-- Quizzes -->
+    <string name="quiz_setup_title">Quiz setup</string>
+    <string name="quiz_count_label">Number of questions</string>
+    <string name="quiz_difficulty_label">Difficulty</string>
+    <string name="quiz_diff_easy">Easy</string>
+    <string name="quiz_diff_medium">Medium</string>
+    <string name="quiz_diff_hard">Hard</string>
+    <string name="quiz_diff_mixed">Mixed</string>
+    <string name="quiz_available_count">%1$d matching question(s) available.</string>
+    <string name="quiz_not_enough_msg">Only %1$d matching question(s) are available (you asked for %2$d). We never make questions up.</string>
+    <string name="quiz_none_available">No reviewed questions match these filters yet.</string>
+    <string name="quiz_start_button">Start quiz</string>
+    <string name="quiz_start_with_available">Start with %1$d</string>
+    <string name="quiz_progress_label">Question %1$d of %2$d</string>
+    <string name="quiz_check_answer">Check answer</string>
+    <string name="quiz_next_question">Next question</string>
+    <string name="quiz_finish_button">See score</string>
+    <string name="quiz_correct_badge">Correct!</string>
+    <string name="quiz_incorrect_badge">Not quite</string>
+    <string name="quiz_explanation_label">Explanation</string>
+    <string name="quiz_result_title">Quiz complete!</string>
+    <string name="quiz_result_score">%1$d / %2$d (%3$d%%)</string>
+    <string name="quiz_result_saved">Attempt saved to your progress.</string>
+    <string name="quiz_result_missed_added">%1$d missed question(s) added to Revise.</string>
+    <string name="quiz_retry_button">Retry quiz</string>
+    <string name="quiz_done_button">Done</string>
+
+    <!-- Short Notes -->
+    <string name="notes_show_button">Show notes</string>
+    <string name="notes_text_size">Text size</string>
+    <string name="notes_bookmark">Bookmark</string>
+    <string name="notes_bookmarked">Bookmarked</string>
+    <string name="notes_mark_read">Mark as read</string>
+    <string name="notes_read">Read</string>
+    <string name="notes_none_match">No reviewed notes match this portion yet.</string>
+    <string name="notes_change_portion">Change portion</string>
+
+    <!-- Explanations & TTS -->
+    <string name="exp_continue_title">Continue from the last topic explained</string>
+    <string name="exp_topic_label">Choose a topic</string>
+    <string name="exp_level_label">Choose explanation level</string>
+    <string name="exp_level_light">Light</string>
+    <string name="exp_level_medium">Medium</string>
+    <string name="exp_level_detailed">Detailed</string>
+    <string name="exp_level_missing">No reviewed %1$s explanation is available for this topic yet. Available: %2$s</string>
+    <string name="exp_tts_title">Read aloud</string>
+    <string name="exp_tts_play">Play</string>
+    <string name="exp_tts_pause">Pause</string>
+    <string name="exp_tts_stop">Stop</string>
+    <string name="exp_tts_speed">Speed</string>
+    <string name="exp_tts_voice_missing">Your phone does not have a %1$s voice installed for read-aloud. Install it in your phone\'s Text-to-Speech settings to listen.</string>
+    <string name="exp_tts_unavailable">Text-to-Speech is not available on this device.</string>
+    <string name="exp_videos_title">Recommended YouTube videos</string>
+    <string name="exp_video_source">Channel: %1$s</string>
+    <string name="exp_video_open">Open video</string>
+    <string name="exp_video_no_app">No app found to open this video link.</string>
+    <string name="exp_no_topics">No reviewed explanations are available for this subject yet.</string>
+
+    <!-- Flashcards & Revision -->
+    <string name="fc_progress">Card %1$d of %2$d</string>
+    <string name="fc_tap_to_reveal">Tap card to reveal answer</string>
+    <string name="fc_front_label">Front</string>
+    <string name="fc_answer_label">Answer</string>
+    <string name="fc_knew_it">I knew it</string>
+    <string name="fc_review_again">Review again</string>
+    <string name="fc_all_done_title">Session complete!</string>
+    <string name="fc_all_done_body">You went through all reviewed flashcards in this subject. Cards marked \"Review again\" are waiting in Revise.</string>
+    <string name="fc_restart">Practice again</string>
+    <string name="revise_title">Revise</string>
+    <string name="revise_all_topics">All topics</string>
+    <string name="revise_streak_label">%1$d of 2 correct in a row</string>
+    <string name="revise_empty_title">Nothing due right now</string>
+    <string name="revise_empty_body">Great job! Missed quiz questions and flashcards marked \"Review again\" appear here until you answer them right twice in a row.</string>
+    <string name="revise_got_it">Got it right</string>
+    <string name="revise_missed_again">Need more practice</string>
+    <string name="revise_cleared_msg">Awesome! Two in a row — item cleared from Revise.</string>
+
+    <!-- Objectives, Reading Time, Tips -->
+    <string name="obj_progress">%1$d of %2$d objectives completed</string>
+    <string name="obj_none">No reviewed objectives are available for this subject yet.</string>
+    <string name="reading_timer_title">Reading timer</string>
+    <string name="reading_start">Start</string>
+    <string name="reading_pause">Pause</string>
+    <string name="reading_stop_save">Stop &amp; save</string>
+    <string name="reading_paused_bg_note">Timer pauses automatically when you leave the app.</string>
+    <string name="reading_saved_msg">Saved %1$s of reading time.</string>
+    <string name="reading_weekly_title">This week vs planned hours</string>
+    <string name="reading_weekly_progress">%1$.1f min read of %2$.1f min planned (%3$.1f hrs/week)</string>
+    <string name="reading_no_goal">Set planned weekly hours in Settings to track your weekly target.</string>
+    <string name="reading_recent_title">Recent sessions</string>
+    <string name="reading_no_sessions">No reading sessions saved for this subject yet.</string>
+    <string name="tips_none">No reviewed study tips are available for this subject yet.</string>
+
+    <!-- Editor Content Screen -->
+    <string name="editor_title">Editor Content</string>
+    <string name="editor_subject_label">Subject</string>
+    <string name="editor_import_json">Import JSON file</string>
+    <string name="editor_import_hint">Select a valid .json chapter file. Items save as pending review and stay hidden from students until you mark them reviewed.</string>
+    <string name="editor_preview_title">Preview (%1$d items)</string>
+    <string name="editor_save_pending">Save as pending review</string>
+    <string name="editor_cancel_preview">Discard</string>
+    <string name="editor_errors_title">File rejected — please fix these issues:</string>
+    <string name="editor_pending_section">Pending review (%1$d)</string>
+    <string name="editor_reviewed_section">Reviewed — visible to students (%1$d)</string>
+    <string name="editor_mark_reviewed">Mark reviewed</string>
+    <string name="editor_mark_all_reviewed">Review all pending</string>
+    <string name="editor_unreview">Unreview</string>
+    <string name="editor_delete">Delete</string>
+    <string name="editor_empty_subject">No content items stored in Firestore for this subject yet.</string>
+    <string name="editor_access_denied">This screen is only available to users with the editor role.</string>
+    <string name="action_back">Back</string>
+
+    <!-- Status Tab & Real-Data Analytics -->
+    <string name="status_subtitle_real">Your real quiz, reading, and streak progress</string>
+    <string name="status_edit_short">Edit</string>
+    <string name="status_kpi_quiz_avg">Quiz average</string>
+    <string name="status_kpi_no_quizzes">Take a quiz to start</string>
+    <string name="status_kpi_from_attempts">From %1$d quiz(zes)</string>
+    <string name="status_kpi_weekly_study">Study this week</string>
+    <string name="status_kpi_vs_plan">Minutes vs weekly plan</string>
+    <string name="status_kpi_no_plan">Set hours in Settings</string>
+    <string name="status_kpi_quizzes_done">Quizzes done</string>
+    <string name="status_kpi_start_first_quiz">Ready when you are</string>
+    <string name="status_kpi_saved_attempts">Saved attempts</string>
+    <string name="status_kpi_streak">Study streak</string>
+    <string name="status_streak_days">%1$d day(s)</string>
+    <string name="status_rest_day_used">Rest day used this week</string>
+    <string name="status_rest_day_available">1 rest day left this week</string>
+    <string name="status_streak_rule_note">A day counts after finishing a quiz, a flashcard set, a note, or 10+ minutes of reading. Opening the app does not count. You get 1 rest day per week without breaking your streak.</string>
+
+    <string name="status_bar_chart_title">All 13 subjects comparison</string>
+    <string name="status_bar_chart_hint">Scroll sideways to see every subject. Tap any subject for details. Empty bars mean no data yet.</string>
+    <string name="status_legend_last_year">Last year</string>
+    <string name="status_legend_quiz_avg">Quiz avg</string>
+    <string name="status_legend_goal">Goal</string>
+
+    <string name="status_line_chart_title">Quiz scores over time</string>
+    <string name="status_line_chart_empty">No quiz attempts saved yet. Finish your first quiz to see your real score trend here.</string>
+    <string name="status_line_single_point">%1$d%% on %2$s (1 quiz so far)</string>
+
+    <string name="status_strongest_weakest_title">Strongest &amp; focus subjects</string>
+    <string name="status_strongest_weakest_empty">Finish quizzes in at least 2 subjects to compare your strongest and weakest scores using real data.</string>
+    <string name="status_strongest_label">Strongest</string>
+    <string name="status_weakest_label">Needs focus</string>
+
+    <string name="status_next_actions_title">What to do next</string>
+    <string name="status_achievements_title">Achievements</string>
+    <string name="status_badge_earned_on">Earned on %1$s</string>
+    <string name="status_badge_earned">Earned</string>
+
+    <string name="status_all_subjects_title">Per-subject status</string>
+    <string name="status_all_subjects_hint">Tap a subject to see trend, gap to goal, reading time, objectives, and missed topics.</string>
+    <string name="status_row_meta">Avg: %1$s  •  Goal: %2$s</string>
+
+    <string name="status_label_on_track">On track</string>
+    <string name="status_label_needs_attention">Needs attention</string>
+    <string name="status_label_not_enough">Not enough data</string>
+
+    <string name="status_subject_snapshot">Snapshot</string>
+    <string name="status_field_rating">Self-rating</string>
+    <string name="status_field_last_year">Last year\'s score</string>
+    <string name="status_field_current_avg">Current average</string>
+    <string name="status_field_goal">Goal score</string>
+    <string name="status_field_gap">Gap to goal</string>
+    <string name="status_field_objectives">Objectives completed</string>
+    <string name="status_not_set">Not set</string>
+    <string name="status_no_quizzes_yet">No quizzes yet</string>
+    <string name="status_subject_trend_title">Subject score trend</string>
+    <string name="status_subject_trend_empty">Take a quiz in this subject to see your score trend.</string>
+    <string name="status_total_reading_mins">Total saved reading time: %1$d min</string>
+    <string name="status_missed_topics_title">Most missed topics</string>
+    <string name="status_missed_topics_empty">No missed quiz topics recorded for this subject yet.</string>
+
+    <!-- Ranking Tab -->
+    <string name="ranking_private_subtitle">Anonymous position &amp; optional friends</string>
+    <string name="ranking_no_attempt_title">Take a quiz to get your rank</string>
+    <string name="ranking_no_attempt_body">Only Mixed-difficulty quizzes with at least 10 questions count toward your rank, so easy or short quizzes cannot raise it. Self-reported scores never count.</string>
+    <string name="ranking_take_quiz_cta">Go to Subjects</string>
+    <string name="ranking_position_headline">You are %1$s of %2$d</string>
+    <string name="ranking_score_badge">Overall score: %1$d%%</string>
+    <string name="ranking_subjects_counted">From %1$d subject(s) with qualifying quizzes</string>
+    <string name="ranking_improve_tip">How to improve: take a Mixed quiz with 10+ questions in a new subject or beat your best score in a current subject.</string>
+    <string name="ranking_privacy_badge">Anonymous record • No name, email, or ID shown</string>
+    <string name="ranking_rule_title">How rank is calculated</string>
+    <string name="ranking_rule_body">• Overall score = average of your best qualifying quiz in each subject you attempted.\n• Only Mixed-difficulty quizzes with at least 10 questions count.\n• Self-reported scores never count.\n• Ranks are calculated from anonymous records with random IDs — no names, emails, or user IDs.\n• ScoreUP never shows other students\' names, scores, or positions.</string>
+    <string name="ranking_by_subject_title">Rank per subject</string>
+    <string name="ranking_subject_pos">%1$s of %2$d • Best: %3$d%%</string>
+    <string name="ranking_subject_unranked">Take a 10+ Mixed quiz to rank</string>
+    <string name="ranking_error_load">Could not load anonymous rankings right now.</string>
+
+    <!-- Friends (Opt-In) -->
+    <string name="friends_section_title">Friends (Optional)</string>
+    <string name="friends_toggle_title">Turn on Friends</string>
+    <string name="friends_toggle_desc_off">Off by default. Turn on only if you want to share your display name, scores, and rank with accepted friends.</string>
+    <string name="friends_toggle_desc_on">On. Only accepted friends can see your display name, scores, and rank — never email, self-ratings, comments, or study history.</string>
+    <string name="friends_code_label">Your private friend code</string>
+    <string name="friends_code_hint">Share this code only with classmates you trust. Both sides must accept.</string>
+    <string name="friends_code_copy">Copy code</string>
+    <string name="friends_code_copied">Friend code copied</string>
+    <string name="friends_code_regenerate">New code</string>
+    <string name="friends_add_title">Add a friend by code</string>
+    <string name="friends_add_label">Enter 8-character code</string>
+    <string name="friends_add_button">Send request</string>
+    <string name="friends_req_sent">Friend request sent. Waiting for them to accept.</string>
+    <string name="friends_req_invalid">Please enter a valid 8-character code.</string>
+    <string name="friends_req_not_found">No student found with that friend code.</string>
+    <string name="friends_req_disabled">That student currently has Friends turned off.</string>
+    <string name="friends_req_self">That is your own friend code.</string>
+    <string name="friends_req_exists">You already have a friend link or request with this student.</string>
+    <string name="friends_req_blocked">Cannot send a request because one side blocked the link.</string>
+    <string name="friends_req_failed">Could not send friend request right now.</string>
+    <string name="friends_incoming_title">Incoming requests (%1$d)</string>
+    <string name="friends_outgoing_title">Waiting for acceptance (%1$d)</string>
+    <string name="friends_accepted_title">Accepted friends (%1$d)</string>
+    <string name="friends_blocked_title">Blocked (%1$d)</string>
+    <string name="friends_empty_accepted">No accepted friends yet. Share your private code or add a friend above.</string>
+    <string name="friends_request_from">Friend request</string>
+    <string name="friends_accept">Accept</string>
+    <string name="friends_decline">Decline</string>
+    <string name="friends_cancel_req">Cancel</string>
+    <string name="friends_remove">Remove</string>
+    <string name="friends_block">Block</string>
+    <string name="friends_unblock">Unblock</string>
+    <string name="friends_confirm_remove_title">Remove friend?</string>
+    <string name="friends_confirm_remove_body">They will immediately stop seeing your name, scores, and rank, and you will stop seeing theirs.</string>
+    <string name="friends_confirm_block_title">Block this student?</string>
+    <string name="friends_confirm_block_body">Their access ends immediately and they cannot send you another request unless you unblock them.</string>
+    <string name="friends_card_rank">%1$s of %2$d</string>
+    <string name="friends_card_score">Score: %1$d%%</string>
+    <string name="friends_card_unranked">No qualifying quiz yet</string>
+    <string name="friends_card_unavailable">Friend turned sharing off or unavailable</string>
+    <string name="friends_msg_on">Friends turned on.</string>
+    <string name="friends_msg_off">Friends turned off. Access paused.</string>
+    <string name="friends_msg_code_updated">New friend code created.</string>
+    <string name="friends_msg_accepted">Friend accepted!</string>
+    <string name="friends_msg_removed">Friend removed.</string>
+    <string name="friends_msg_blocked">Student blocked. Access ended immediately.</string>
+
+    <!-- About Tab Enhancements -->
+    <string name="about_purpose_body">ScoreUP exists to improve students\' scores and abilities through their own effort and support from others.</string>
+    <string name="about_how_title">How ScoreUP works</string>
+    <string name="about_how_body">1. Pick your active Grade 10 subjects and set honest goals.\n2. Study with reviewed short notes, explanations, flashcards, objectives, and a reading timer — even offline.\n3. Take quizzes and revise missed questions until you get two right in a row.\n4. Track honest trends in Status and celebrate steady effort.\n5. Optionally check your anonymous rank or connect with trusted classmates via private friend codes.</string>
+    <string name="about_tabs_guide_title">Guide to every tab</string>
+    <string name="about_guide_subjects">All 13 Grade 10 subjects with quizzes, short notes, explanations (plus read-aloud), flashcards, Revise, objectives, reading timer, and study tips.</string>
+    <string name="about_guide_status">Your real quiz average, weekly study minutes vs plan, 13-subject chart, score trend, max 3 next actions, gentle streak, and permanent achievements.</string>
+    <string name="about_guide_ranking">Your anonymous position from qualifying quizzes (Mixed, 10+ questions) plus opt-in Friends with mutual acceptance and instant remove/block.</string>
+    <string name="about_guide_about">App purpose, version, creator contact, guides, calculation rules, Privacy Policy, Terms, and open-source licences.</string>
+    <string name="about_calc_title">How Status &amp; Rank are calculated</string>
+    <string name="about_calc_body">• Status averages &amp; trends: calculated directly from your saved quiz attempts and reading timer sessions. No numbers are ever invented.\n• Study streak: a day counts only after finishing a quiz, a flashcard set, a note, or 10+ minutes of reading. Opening the app does not count. One rest day per week is allowed.\n• Rank score: average of your best Mixed-difficulty quiz (10+ questions) in each attempted subject. Easy, short, or self-reported scores never count.</string>
+    <string name="about_view_licenses">Open-source licences</string>
+    <string name="about_licenses_title">Open-source licences</string>
+    <string name="about_licenses_body">ScoreUP is built with open-source libraries:\n\n• Jetpack Compose, AndroidX Core, Lifecycle, Navigation, Biometric &amp; Credential Manager — Apache License 2.0\n• Material 3 &amp; Material Symbols Icons — Apache License 2.0\n• Kotlin Coroutines — Apache License 2.0\n• Firebase Auth &amp; Cloud Firestore Android SDK — Apache License 2.0\n• Coil Image Loader — Apache License 2.0\n• Noto Sans Ethiopic &amp; bundled display fonts — SIL Open Font License 1.1\n\nFull licence texts are available at apache.org/licenses/LICENSE-2.0 and scripts.sil.org/OFL.</string>
+
+    <!-- Unified Settings: Profile, Appearance, Accessibility, Study, Reminder, Teacher Link, Language, Storage, Help -->
+    <string name="settings_section_profile">Profile</string>
+    <string name="settings_profile_goals_summary">%1$d active subject(s) • %2$d goal(s) set</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_theme_label">Theme</string>
+    <string name="settings_theme_system">Follow phone</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_accent_label">Accent colour</string>
+    <string name="settings_accent_amber">Warm Amber</string>
+    <string name="settings_accent_teal">Calm Teal</string>
+    <string name="settings_accent_indigo">Soft Indigo</string>
+
+    <string name="settings_section_accessibility">Accessibility</string>
+    <string name="settings_text_size_label">Text size (%1$d%%)</string>
+    <string name="settings_text_size_note">Combines with your phone\'s font size setting (supports 200%+ scaling and TalkBack).</string>
+    <string name="settings_high_contrast_title">High contrast</string>
+    <string name="settings_high_contrast_desc">Stronger borders and darker secondary text for easier reading</string>
+    <string name="settings_reduce_motion_title">Reduce motion</string>
+    <string name="settings_reduce_motion_desc">Minimizes transitions and animations</string>
+    <string name="settings_tts_speed_label">Read-aloud speed (%1$.2fx)</string>
+    <string name="settings_quiz_timer_title">Quiz timer</string>
+    <string name="settings_quiz_timer_desc">Option to allow or turn off any countdown timer in quizzes</string>
+
+    <string name="settings_section_study_prefs">Study</string>
+    <string name="settings_daily_goal_label">Daily study goal (%1$d min)</string>
+    <string name="settings_timer_length_label">Reading timer length (%1$d min)</string>
+    <string name="settings_reminder_title">Daily study reminder</string>
+    <string name="settings_reminder_desc_off">Off by default. Choose days and time for a calm nudge.</string>
+    <string name="settings_reminder_desc_on">Scheduled around %1$s (no personal details shown on lock screen).</string>
+    <string name="settings_reminder_time_label">Reminder time</string>
+    <string name="settings_reminder_pick_time">Change time</string>
+    <string name="settings_reminder_days_label">Days</string>
+    <string name="settings_reminder_permission_title">Allow study reminders?</string>
+    <string name="settings_reminder_permission_body">ScoreUP only sends the single study reminder you turn on — never ads or personal details on your lock screen. You can refuse and still use every study tool in ScoreUP.</string>
+    <string name="settings_reminder_permission_allow">Continue</string>
+    <string name="settings_reminder_permission_denied">Notifications are off, so ScoreUP cannot show the reminder. Everything else still works normally.</string>
+    <string name="settings_reminder_saved">Study reminder updated.</string>
+    <string name="settings_reminder_off">Study reminder turned off.</string>
+
+    <string name="reminder_channel_name">Study Reminders</string>
+    <string name="reminder_channel_desc">Optional calm daily study reminders with no personal details on the lock screen.</string>
+    <string name="reminder_notif_title">Time for your study session</string>
+    <string name="reminder_notif_body">Open ScoreUP whenever you are ready to practice.</string>
+    <string name="reminder_public_lockscreen_text">You have a scheduled reminder.</string>
+
+    <string name="day_mon">Mon</string>
+    <string name="day_tue">Tue</string>
+    <string name="day_wed">Wed</string>
+    <string name="day_thu">Thu</string>
+    <string name="day_fri">Fri</string>
+    <string name="day_sat">Sat</string>
+    <string name="day_sun">Sun</string>
+
+    <string name="settings_section_teacher">Teacher &amp; Classes</string>
+    <string name="settings_teacher_privacy_note">Joining a class is optional. Only teachers of classes you join can see your name, grade, subject ratings/goals, quiz attempts, study minutes, and completed objectives. Teachers never see your email, password, private comments, or friend list.</string>
+    <string name="settings_class_code_label">8-character class code</string>
+    <string name="settings_class_lookup_button">Look up class</string>
+    <string name="settings_class_preview_title">Confirm joining this class?</string>
+    <string name="settings_class_preview_body">Class: %1$s\nTeacher: %2$s\nGrade: %3$d\n\nBy joining, this teacher can view your name, grade, subject ratings/goals, quiz attempts, study minutes, and completed objectives. You can leave anytime.</string>
+    <string name="settings_class_confirm_join">Confirm &amp; join</string>
+    <string name="settings_class_empty">You have not joined any class yet.</string>
+    <string name="settings_class_leave">Leave</string>
+    <string name="settings_class_leave_title">Leave %1$s?</string>
+    <string name="settings_class_leave_body">Your teacher will immediately lose access to your study progress for this class.</string>
+    <string name="settings_class_joined">Joined class successfully.</string>
+    <string name="settings_class_left">Left class. Teacher access ended immediately.</string>
+    <string name="settings_class_err_invalid">Enter a valid 8-character class code (letters &amp; numbers).</string>
+    <string name="settings_class_err_not_found">No class found for that code. Double-check with your teacher.</string>
+    <string name="settings_class_err_already">You are already in this class.</string>
+    <string name="settings_class_err_failed">Could not complete the class action right now. Please try again.</string>
+    <string name="settings_class_teacher_label">Teacher: %1$s • Grade %2$d</string>
+
+    <string name="settings_section_language">Language</string>
+    <string name="settings_language_en">English</string>
+    <string name="settings_language_note">Only fully translated languages are listed. More Ethiopian languages will be added once fully translated.</string>
+
+    <string name="settings_section_privacy">Privacy &amp; security</string>
+    <string name="settings_privacy_what_friends">Friends can see: display name, scores &amp; rank only (never email, comments, ratings, or history).</string>
+    <string name="settings_privacy_what_teachers">Teachers can see: name, grade, subject ratings/goals, quiz attempts, study minutes &amp; objectives (never email, password, comments, or friends).</string>
+
+    <string name="settings_section_storage">Offline content &amp; storage</string>
+    <string name="settings_storage_summary">Cached locally on device: ~%1$.1f MB (plus Firestore offline cache)</string>
+    <string name="settings_storage_note">Saved subjects, notes, quizzes, and your progress stay available offline and sync automatically when connected.</string>
+
+    <string name="settings_section_help">Help &amp; account</string>
+    <string name="settings_help_title">Help &amp; report a problem</string>
+    <string name="settings_help_body">Email Nafyad and Negasa at nafyad.his@outlook.com</string>
+    <string name="settings_help_subject">ScoreUP Support / Problem Report</string>
+    <string name="settings_about_row">About ScoreUP</string>
+    <string name="settings_about_row_desc">Purpose, guides, calculation rules, policies &amp; licences</string>
+
+    <!-- Textbook Chapters & Editor Chapter Management -->
+    <string name="editor_tab_chapters">Chapters</string>
+    <string name="editor_tab_content">Content</string>
+    <string name="editor_load_english_title">Grade 10 English textbook contents</string>
+    <string name="editor_load_english_desc">Loads the 10 verified units, topics, and printed page ranges from the Grade 10 English textbook (2023) once. Replaces any sample English chapter only and never overwrites edited chapters, reviewed content, or student records.</string>
+    <string name="editor_load_english_button">Load Grade 10 English chapters (once)</string>
+    <string name="editor_load_english_done">Loaded %1$d English chapter(s) (removed %2$d sample chapter(s)).</string>
+    <string name="editor_load_english_already">All 10 English chapters are already loaded.</string>
+    <string name="editor_add_chapter">Add chapter</string>
+    <string name="editor_edit_chapter">Edit chapter</string>
+    <string name="editor_delete_chapter_title">Delete chapter?</string>
+    <string name="editor_delete_chapter_body">Delete \"%1$s\"? Reviewed notes, questions, and student records are not deleted.</string>
+    <string name="editor_chapters_empty">No chapters saved for this subject yet. Content coming soon.</string>
+    <string name="editor_chapter_number_label">Unit / chapter number (1–100)</string>
+    <string name="editor_chapter_title_label">Chapter title</string>
+    <string name="editor_chapter_first_page_label">First printed page</string>
+    <string name="editor_chapter_last_page_label">Last printed page</string>
+    <string name="editor_chapter_topics_label">Topics (one per line)</string>
+    <string name="editor_chapter_topics_hint">e.g. 1.1 Listening: Population Explosion</string>
+    <string name="editor_chapter_save">Save chapter</string>
+    <string name="editor_chapter_saved">Chapter saved.</string>
+    <string name="editor_chapter_deleted">Chapter deleted.</string>
+    <string name="editor_chapter_error_number">Enter a chapter number between 1 and 100.</string>
+    <string name="editor_chapter_error_title">Enter a chapter title (1–200 characters).</string>
+    <string name="editor_chapter_error_pages">Enter valid printed pages (first 1–2000, last ≥ first and ≤ 2000).</string>
+    <string name="editor_chapter_error_topics">Enter at least one topic (max 100 topics).</string>
+    <string name="editor_chapter_page_range">pp. %1$d–%2$d</string>
+    <string name="editor_chapter_unit_prefix">Unit %1$d: %2$s</string>
+    <string name="editor_chapter_edit_desc">Edit %1$s</string>
+    <string name="editor_chapter_delete_desc">Delete %1$s</string>
+    <string name="editor_chapter_topics_count">%1$d topic(s)</string>
+    <string name="editor_chapters_coming_soon_note">Other subjects stay \"Content coming soon\" until their textbook contents are provided.</string>
+    <string name="exp_no_reviewed_for_topic">No reviewed explanation is available for this topic yet.</string>
+
+    <!-- Subject Textbook / Book Reader & Editor -->
+    <string name="editor_tab_book">Book</string>
+    <string name="editor_book_title">Textbook PDF link</string>
+    <string name="editor_book_subtitle">Add a direct PDF or Google Drive share link for %1$s. Students can download it once and read it offline.</string>
+    <string name="editor_book_field_title">Book title</string>
+    <string name="editor_book_field_url">PDF download link</string>
+    <string name="editor_book_url_help">Paste a direct https:// PDF link or a Google Drive share link set to \"Anyone with the link\".</string>
+    <string name="editor_book_drive_detected">Google Drive share link detected — it will be converted for download automatically.</string>
+    <string name="editor_book_field_offset">Page number offset (PDF page minus printed page)</string>
+    <string name="editor_book_offset_help">Example: if printed page 1 is PDF page 11, enter 10.</string>
+    <string name="editor_book_offset_help_english">Grade 10 English textbook: printed page 1 (Unit 1) is PDF page 11, so the offset is 10.</string>
+    <string name="editor_book_use_english_offset">Use English offset (10)</string>
+    <string name="editor_book_error_url">Enter a valid http:// or https:// link (or leave it empty to remove).</string>
+    <string name="editor_book_error_offset">Enter a whole number between -500 and 500.</string>
+    <string name="editor_book_save">Save book</string>
+    <string name="editor_book_remove">Remove book link</string>
+    <string name="editor_book_remove_confirm_title">Remove book link?</string>
+    <string name="editor_book_remove_confirm_body">This removes the linked PDF for %1$s. Students who already downloaded a copy can still read or delete it on their phones.</string>
+
+    <string name="study_act_book">Book</string>
+    <string name="study_act_book_desc_local">On this phone only · %1$s</string>
+    <string name="study_act_book_desc_offline">Saved offline · %1$s</string>
+    <string name="study_act_book_desc_titled_remote">%1$s · Download to read offline</string>
+    <string name="study_act_book_desc_remote">Download the textbook PDF to read offline</string>
+
+    <string name="book_coming_soon">Book coming soon</string>
+    <string name="book_coming_soon_body">No textbook link has been added for %1$s yet. You can still choose a PDF from your phone — it stays on this phone only.</string>
+    <string name="book_coming_soon_editor_body">No textbook link has been added for %1$s yet. As an editor, you can add a PDF link under Editor Content → Book, or choose a PDF from your phone.</string>
+    <string name="book_title_fallback">%1$s Textbook</string>
+    <string name="book_badge_local_phone">On this phone only</string>
+    <string name="book_badge_offline">Saved offline</string>
+    <string name="book_chapters_action">Chapters</string>
+    <string name="book_go_to_page_action">Go to page</string>
+    <string name="book_more_options">More book options</string>
+    <string name="book_choose_from_phone">Choose PDF from phone</string>
+    <string name="book_download_linked">Download linked book</string>
+    <string name="book_delete_copy">Delete saved copy</string>
+    <string name="book_file_size">File size: %1$s</string>
+    <string name="book_file_size_unknown">File size unavailable until download starts</string>
+    <string name="book_download_desc">Download once to save this textbook in private app storage so you can read it anytime offline.</string>
+    <string name="book_offline_before_download">You are offline. Connect to the internet to download this textbook, or choose a PDF from your phone.</string>
+    <string name="book_download_button">Download</string>
+    <string name="book_downloading_title">Downloading textbook…</string>
+    <string name="book_downloading_progress">%1$s of %2$s (%3$d%%)</string>
+    <string name="book_downloading_indeterminate">Downloaded %1$s</string>
+    <string name="book_downloaded_offline">Book saved for offline reading.</string>
+    <string name="book_local_imported">PDF saved on this phone only.</string>
+    <string name="book_err_title">Could not open book</string>
+    <string name="book_err_invalid_url">The saved book link is not a valid web link. Ask an editor to check it.</string>
+    <string name="book_err_http">The server returned an error (HTTP %1$d). Check that the link works and try again.</string>
+    <string name="book_err_not_pdf">That link did not return a PDF file. Make sure it points directly to a PDF (not a web page).</string>
+    <string name="book_err_drive_access">Google Drive blocked the download. Ask the editor to set sharing to \"Anyone with the link\" (Viewer).</string>
+    <string name="book_err_offline">No internet connection. Connect to download the book, or choose a PDF from your phone.</string>
+    <string name="book_err_network">Download failed because of a connection problem. Check your connection and try again.</string>
+    <string name="book_err_corrupted">This PDF could not be read. It may be damaged or password-protected.</string>
+    <string name="book_err_local_file">The file you selected is not a valid PDF. Choose another PDF from your phone.</string>
+    <string name="book_chapters_title">Jump to chapter</string>
+    <string name="book_chapters_offset_note">Printed page numbers are adjusted by %1$+d to match PDF pages.</string>
+    <string name="book_chapters_empty">No chapters are listed for this subject yet.</string>
+    <string name="book_pdf_page_chip">PDF p. %1$d</string>
+    <string name="book_go_to_page_title">Go to PDF page</string>
+    <string name="book_go_to_page_label">Page number (1–%1$d)</string>
+    <string name="book_go_to_page_error">Enter a page number from 1 to %1$d.</string>
+    <string name="book_go_to_page_go">Go</string>
+    <string name="book_printed_page_preview">Printed page ~%1$d</string>
+    <string name="book_delete_confirm_title">Delete saved copy?</string>
+    <string name="book_delete_confirm_body">This removes the PDF stored inside ScoreUP on this phone to free up space. If there is a linked book, you can download it again later.</string>
+    <string name="book_deleted_message">Saved book copy deleted.</string>
+    <string name="book_page_indicator">Page %1$d of %2$d</string>
+    <string name="book_page_indicator_with_printed">PDF %1$d / %2$d (Printed %3$d)</string>
+    <string name="book_reset_zoom">Reset zoom</string>
+    <string name="book_page_content_desc">Textbook page %1$d</string>
+    <string name="book_badge_bundled">Included offline</string>
+    <string name="study_act_book_desc_bundled">Open included PDF offline (%1$s)</string>
+    <string name="book_annotate_action">Highlight &amp; comment tools</string>
+    <string name="book_annotations_list_action">My highlights and comments</string>
+    <string name="book_highlight_mode">Highlight</string>
+    <string name="book_erase_mode">Erase</string>
+    <string name="book_undo_action">Undo</string>
+    <string name="book_done_action">Done</string>
+    <string name="book_color_yellow">Yellow highlight</string>
+    <string name="book_color_green">Green highlight</string>
+    <string name="book_color_blue">Blue highlight</string>
+    <string name="book_highlight_hint">Drag on a page to highlight. Pinch to zoom.</string>
+    <string name="book_erase_hint">Tap a highlight or pin to remove it.</string>
+    <string name="book_normal_hint">Long-press a page to add a comment pin.</string>
+    <string name="book_comment_add_title">Add comment</string>
+    <string name="book_comment_edit_title">Comment</string>
+    <string name="book_comment_label">Your note</string>
+    <string name="book_comment_empty_error">Please write a comment before saving.</string>
+    <string name="book_comment_page_label">PDF page %1$d</string>
+    <string name="book_comment_save">Save</string>
+    <string name="book_comment_delete">Delete</string>
+    <string name="book_comment_pin_cd">Comment pin on page %1$d: %2$s</string>
+    <string name="book_comment_saved">Comment saved.</string>
+    <string name="book_comment_deleted">Comment deleted.</string>
+    <string name="book_highlight_deleted">Highlight removed.</string>
+    <string name="book_highlight_undone">Last highlight undone.</string>
+    <string name="book_annotations_sheet_title">My highlights and comments</string>
+    <string name="book_annotations_empty">No highlights or comments yet. Tap the highlight button to mark text, or long-press any page to add a comment pin.</string>
+    <string name="book_annotations_highlight_label">Highlight</string>
+    <string name="book_annotations_comment_label">Comment</string>
+    <string name="book_annotations_page_label">PDF p. %1$d</string>
+    <string name="book_annotations_page_printed_label">PDF p. %1$d (Printed p. %2$d)</string>
+    <string name="book_annotations_delete_cd">Delete this item</string>
+    <string name="book_annotations_count_badge">%1$d</string>
+</resources>

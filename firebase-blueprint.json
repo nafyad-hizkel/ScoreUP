@@ -1,0 +1,313 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "Student or editor profile document. Role is immutable by clients and defaults to student on creation; adults receive editor role manually in the Firebase Console.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "email": { "type": "string", "format": "email" },
+        "photoUrl": { "type": "string" },
+        "role": { "type": "string", "enum": ["student", "editor", "teacher"] },
+        "grade": { "type": "integer" },
+        "consentVersion": { "type": "string" },
+        "consentAcceptedAt": { "type": "string", "format": "date-time" },
+        "onboardingComplete": { "type": "boolean" },
+        "onboardingStep": { "type": "integer" },
+        "onboardingSubjectIndex": { "type": "integer" },
+        "currentStatusNote": { "type": "string" },
+        "activeSubjectIds": { "type": "array" },
+        "additionalNote": { "type": "string" },
+        "lastStudiedSubjectId": { "type": "string" },
+        "lastStudiedActivity": { "type": "string", "enum": ["quiz", "notes", "explanation", "flashcards", "objectives", "reading", "tips", "revise", "overview", "book"] },
+        "lastStudiedAt": { "type": "string", "format": "date-time" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "email", "role", "grade", "onboardingComplete", "createdAt", "updatedAt"]
+    },
+    "StudentSubject": {
+      "title": "StudentSubject",
+      "description": "Per-student progress, self-assessment, quiz average, notes/objectives progress, last explained topic, and reading minutes for a single subject.",
+      "type": "object",
+      "properties": {
+        "subjectName": { "type": "string" },
+        "rating": { "type": "integer" },
+        "lastYearScore": { "type": "integer" },
+        "lastYearNotTaken": { "type": "boolean" },
+        "goalScore": { "type": "integer" },
+        "targetScore": { "type": "integer" },
+        "studyHoursPerWeek": { "type": "number" },
+        "notesCount": { "type": "integer" },
+        "progressPercent": { "type": "integer" },
+        "quizAverage": { "type": "number" },
+        "quizAttemptsCount": { "type": "integer" },
+        "quizScoreSum": { "type": "number" },
+        "bookmarkedNoteIds": { "type": "array" },
+        "readNoteIds": { "type": "array" },
+        "completedObjectiveIds": { "type": "array" },
+        "masteredFlashcardIds": { "type": "array" },
+        "lastExplainedTopic": { "type": "string" },
+        "lastExplainedLevel": { "type": "string", "enum": ["light", "medium", "detailed"] },
+        "lastActivityType": { "type": "string" },
+        "weeklyReadingMinutes": { "type": "number" },
+        "readingWeekKey": { "type": "string" },
+        "totalReadingMinutes": { "type": "number" },
+        "lastStudiedAt": { "type": "string", "format": "date-time" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["createdAt", "updatedAt"]
+    },
+    "QuizAttempt": {
+      "title": "QuizAttempt",
+      "description": "Immutable record of a completed quiz attempt owned strictly by the student.",
+      "type": "object",
+      "properties": {
+        "subjectId": { "type": "string" },
+        "score": { "type": "integer" },
+        "totalQuestions": { "type": "integer" },
+        "percentage": { "type": "number" },
+        "difficulty": { "type": "string", "enum": ["easy", "medium", "hard", "mixed"] },
+        "topics": { "type": "array" },
+        "missedQuestionIds": { "type": "array" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["subjectId", "score", "totalQuestions", "percentage", "difficulty", "topics", "missedQuestionIds", "createdAt"]
+    },
+    "ReadingSession": {
+      "title": "ReadingSession",
+      "description": "Saved reading timer session in seconds and minutes owned strictly by the student.",
+      "type": "object",
+      "properties": {
+        "subjectId": { "type": "string" },
+        "durationSeconds": { "type": "integer" },
+        "minutes": { "type": "number" },
+        "weekKey": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["subjectId", "durationSeconds", "minutes", "weekKey", "createdAt"]
+    },
+    "RevisionItem": {
+      "title": "RevisionItem",
+      "description": "Missed quiz question or 'Review again' flashcard awaiting 2 consecutive correct answers.",
+      "type": "object",
+      "properties": {
+        "subjectId": { "type": "string" },
+        "contentId": { "type": "string" },
+        "sourceType": { "type": "string", "enum": ["question", "flashcard"] },
+        "topic": { "type": "string" },
+        "chapter": { "type": "string" },
+        "title": { "type": "string" },
+        "body": { "type": "string" },
+        "options": { "type": "array" },
+        "answerIndex": { "type": "integer" },
+        "pageStart": { "type": "integer" },
+        "pageEnd": { "type": "integer" },
+        "consecutiveCorrect": { "type": "integer" },
+        "due": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["subjectId", "contentId", "sourceType", "topic", "title", "body", "consecutiveCorrect", "due", "createdAt", "updatedAt"]
+    },
+    "Subject": {
+      "title": "Subject",
+      "description": "Shared Grade 10 curriculum subject managed exclusively by editors.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "icon": { "type": "string" },
+        "order": { "type": "integer" },
+        "grade": { "type": "integer" },
+        "bookTitle": { "type": "string" },
+        "bookUrl": { "type": "string" },
+        "bookPageOffset": { "type": "integer" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "icon", "order"]
+    },
+    "Chapter": {
+      "title": "Chapter",
+      "description": "Textbook chapter metadata inside a subject.",
+      "type": "object",
+      "properties": {
+        "number": { "type": "integer" },
+        "title": { "type": "string" },
+        "firstPage": { "type": "integer" },
+        "lastPage": { "type": "integer" },
+        "topics": { "type": "array" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["number", "title", "firstPage", "lastPage", "topics"]
+    },
+    "ContentItem": {
+      "title": "ContentItem",
+      "description": "Study item under subjects/{subjectId}/content. Students can only read items with reviewed == true. Only editors can write or review.",
+      "type": "object",
+      "properties": {
+        "subject": { "type": "string" },
+        "chapter": { "type": "string" },
+        "type": { "type": "string", "enum": ["question", "note", "explanation", "flashcard", "objective", "tip", "video"] },
+        "topic": { "type": "string" },
+        "pageStart": { "type": "integer" },
+        "pageEnd": { "type": "integer" },
+        "difficulty": { "type": "string", "enum": ["easy", "medium", "hard"] },
+        "level": { "type": "string", "enum": ["light", "medium", "detailed"] },
+        "title": { "type": "string" },
+        "body": { "type": "string" },
+        "options": { "type": "array" },
+        "answerIndex": { "type": "integer" },
+        "url": { "type": "string" },
+        "source": { "type": "string" },
+        "reviewed": { "type": "boolean" },
+        "isSample": { "type": "boolean" },
+        "reviewedBy": { "type": "string" },
+        "reviewedAt": { "type": "string", "format": "date-time" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["subject", "chapter", "type", "topic", "reviewed"]
+    },
+    "ClassRoom": {
+      "title": "ClassRoom",
+      "description": "Teacher-managed class document prepared for the separate teacher admin app.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "joinCode": { "type": "string" },
+        "teacherIds": { "type": "array" },
+        "teacherName": { "type": "string" },
+        "grade": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "joinCode", "teacherIds", "teacherName", "grade", "createdAt", "updatedAt"]
+    },
+    "ClassMembership": {
+      "title": "ClassMembership",
+      "description": "Link between a student and a teacher-managed class created via exact 8-character joinCode.",
+      "type": "object",
+      "properties": {
+        "classId": { "type": "string" },
+        "studentUid": { "type": "string" },
+        "studentName": { "type": "string" },
+        "grade": { "type": "integer" },
+        "className": { "type": "string" },
+        "teacherName": { "type": "string" },
+        "teacherIds": { "type": "array" },
+        "joinCode": { "type": "string" },
+        "joinedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["classId", "studentUid", "studentName", "grade", "className", "teacherName", "teacherIds", "joinCode", "joinedAt"]
+    },
+    "TeacherSummary": {
+      "title": "TeacherSummary",
+      "description": "Strictly separated teacher-readable summary per student. Never contains email, passwords, private comments, or friend lists.",
+      "type": "object",
+      "properties": {
+        "studentUid": { "type": "string" },
+        "name": { "type": "string" },
+        "grade": { "type": "integer" },
+        "activeSubjectIds": { "type": "array" },
+        "teacherIds": { "type": "array" },
+        "classIds": { "type": "array" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["studentUid", "name", "grade", "activeSubjectIds", "teacherIds", "classIds", "updatedAt"]
+    },
+    "BookAnnotation": {
+      "title": "BookAnnotation",
+      "description": "Per-student textbook PDF highlight or comment pin with normalized 0..1 page coordinates. Strictly private to the owning student.",
+      "type": "object",
+      "properties": {
+        "subjectId": { "type": "string" },
+        "type": { "type": "string" },
+        "pageNumber": { "type": "integer" },
+        "x": { "type": "number" },
+        "y": { "type": "number" },
+        "width": { "type": "number" },
+        "height": { "type": "number" },
+        "color": { "type": "string" },
+        "text": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["subjectId", "type", "pageNumber", "x", "y", "width", "height", "color", "text", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/User" },
+      "description": "Private profile, consent, onboarding, and last-studied pointer owned strictly by userId."
+    },
+    "/users/{userId}/subjects/{subjectId}": {
+      "schema": { "$ref": "#/entities/StudentSubject" },
+      "description": "Private per-subject student progress, quiz averages, bookmarks, and reading time."
+    },
+    "/users/{userId}/quizAttempts/{attemptId}": {
+      "schema": { "$ref": "#/entities/QuizAttempt" },
+      "description": "Private immutable quiz attempt history owned strictly by userId."
+    },
+    "/users/{userId}/readingSessions/{sessionId}": {
+      "schema": { "$ref": "#/entities/ReadingSession" },
+      "description": "Private immutable reading timer sessions owned strictly by userId."
+    },
+    "/users/{userId}/revisionItems/{itemId}": {
+      "schema": { "$ref": "#/entities/RevisionItem" },
+      "description": "Private revision queue for missed quiz questions and review-again flashcards."
+    },
+    "/users/{userId}/studyEvents/{eventId}": {
+      "description": "Immutable qualifying study events (quiz, flashcard_set, note_read, reading_10m, objectives_chapter) used to compute streak and achievements."
+    },
+    "/users/{userId}/achievements/{achievementId}": {
+      "description": "Permanent earned achievement badges owned strictly by userId (never updated or revoked)."
+    },
+    "/users/{userId}/bookAnnotations/{annotationId}": {
+      "schema": { "$ref": "#/entities/BookAnnotation" },
+      "description": "Private textbook PDF highlights and comment pins owned strictly by userId with normalized 0..1 page coordinates."
+    },
+    "/rankOwnership/{rankId}": {
+      "description": "Unreadable ownership map (ownerUid, createdAt) enabling owner-only writes on rankings without exposing UIDs."
+    },
+    "/rankings/{rankId}": {
+      "description": "Zero-PII anonymous score record (overallScore, subjectBest, subjectCount, grade, updatedAt) keyed by random rankId."
+    },
+    "/friendCodes/{code}": {
+      "description": "Exact-lookup-only (list disabled) private 8-character friend code pointing to ownerUid and enabled status."
+    },
+    "/friendships/{pairId}": {
+      "description": "Mutual friendship link (pending -> accepted, or blocked). Requester must know receiver's active code; only receiver can accept."
+    },
+    "/friendProfiles/{userId}": {
+      "description": "Minimal profile (displayName, scores, rank, friendsEnabled) readable ONLY by accepted friends while enabled. Never holds email, self-ratings, comments, or study history."
+    },
+    "/classes/{classId}": {
+      "schema": { "$ref": "#/entities/ClassRoom" },
+      "description": "Teacher-managed class document. Readable by its teachers and enrolled students."
+    },
+    "/classCodes/{joinCode}": {
+      "description": "Exact-lookup-only (list disabled) 8-character class join code used for preview-and-confirm enrollment."
+    },
+    "/classMemberships/{membershipId}": {
+      "schema": { "$ref": "#/entities/ClassMembership" },
+      "description": "Student-class enrollment ({classId}_{studentUid}). Student can leave (delete) anytime to immediately revoke teacher access."
+    },
+    "/teacherSummaries/{studentUid}": {
+      "schema": { "$ref": "#/entities/TeacherSummary" },
+      "description": "Strictly allow-listed teacher-readable student summary separated from private users/{uid}."
+    },
+    "/subjects/{subjectId}": {
+      "schema": { "$ref": "#/entities/Subject" },
+      "description": "Shared Grade 10 subjects."
+    },
+    "/subjects/{subjectId}/chapters/{chapterId}": {
+      "schema": { "$ref": "#/entities/Chapter" },
+      "description": "Shared textbook chapters."
+    },
+    "/subjects/{subjectId}/content/{contentId}": {
+      "schema": { "$ref": "#/entities/ContentItem" },
+      "description": "Shared study content. Students read only reviewed == true; editors write and review."
+    }
+  }
+}

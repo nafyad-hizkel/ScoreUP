@@ -1,0 +1,6 @@
+{
+  "name": "ScoreUP",
+  "description": "Study companion for Grade 10 students in Ethiopia with Google Sign-In, privacy consent, and cloud sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
